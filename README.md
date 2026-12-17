@@ -7,7 +7,7 @@
 ## Kotonoe Studio
 
 <p align="center">
-  <img src="assets/kotonoe-studio.svg" width="480" alt="Kotonoe Studio">
+  <a href="https://lamoroniqn.booth.pm/items/9414994"><img src="assets/kotonoe-studio.svg" width="480" alt="Kotonoe Studio"></a>
 </p>
 
 チャットで相談しながらプロンプトを作り、そのまま ComfyUI で画像にする Windows アプリです。ローカルで動く言語モデル（Ollama）と画像生成（ComfyUI）を、1つのウィンドウにまとめています。
@@ -16,7 +16,7 @@
 - ComfyUI の画面をアプリ内に表示し、いつものワークフロー編集もそのまま利用
 - Ollama と ComfyUI は、初回セットアップでアプリからインストール可能
 
-**販売ページ:** BOOTH で準備中
+**販売ページ:** [BOOTH（らもろんのおみせ）](https://lamoroniqn.booth.pm/items/9414994)
 
 ## ほかに作っているもの
 
